@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image to PDF Converter</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Image → PDF Converter</h1>
+        <a href="index.html" class="back">← Back Home</a>
+    </header>
+
+    <main>
+        <input type="file" id="imgToPdfInput">
+        <button onclick="imgToPdf()">Convert</button>
+    </main>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="js/img-to-pdf.js"></script>
+</body>
+
+</html>

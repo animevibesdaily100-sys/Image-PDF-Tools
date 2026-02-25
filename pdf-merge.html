@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PDF Merge</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>PDF Merge</h1>
+        <a href="index.html" class="back">← Back Home</a>
+    </header>
+
+    <main>
+        <input type="file" id="pdfMergeInput" multiple accept=".pdf">
+        <button onclick="mergePdf()">Convert</button>
+    </main>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf-lib/1.17.1/pdf-lib.min.js"></script>
+    <script src="js/pdf-merge.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PDF Split</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>PDF Split</h1>
+        <a href="index.html" class="back">← Back Home</a>
+    </header>
+
+    <main>
+        <input type="file" id="pdfSplitInput" accept=".pdf">
+        <input type="number" id="splitPage" placeholder="Enter page number to split">
+        <button onclick="splitPdf()">Convert</button>
+    </main>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf-lib/1.17.1/pdf-lib.min.js"></script>
+    <script src="js/pdf-split.js"></script>
+</body>
+
+</html>
